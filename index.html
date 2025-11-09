@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Kuchupuchu</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="page1" class="card-page active">
+        <div class="card-content">
+            <p class="for-my"><H1>FOR MY</H1></p>
+            <h1 class="name-header">MUMMY AND PAPA 😘</h1>
+            <h2 class="apology">WISHING YOU<H1>HAPPY<H1>ANNIVERSARY</h2>
+            <p class="message-body">
+         MAY YOU BOTH LIVE LONG ❤️
+            </p>
+            <img src="https://th.bing.com/th/id/OIP.ik3gjGpCqlbMHrcN59LqJQHaHa?o=7&cb=ucfimgc2rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Cute Hello Kitty icon" class="kitty-icon">
+            <button class="next-btn" onclick="goToPage(2)">Next →</button>
+        </div>
+    </div>
+
+    <div id="page2" class="card-page">
+        <div class="game-container">
+            <p class="instruction-text">Fill the heart to continue</p>
+            <div class="tic-tac-toe-grid" id="game-grid">
+                <div class="cell" data-index="0">❤️</div>
+                <div class="cell" data-index="1">❌</div>
+                <div class="cell" data-index="2">❌</div>
+                <div class="cell" data-index="3">❌</div>
+                <div class="cell" data-index="4"></div> <div class="cell" data-index="5">❌</div>
+                <div class="cell" data-index="6">❌</div>
+                <div class="cell" data-index="7">❌</div>
+                <div class="cell" data-index="8">❤️</div>
+            </div>
+            <p id="game-message" class="hidden">MAY YOUR LIFE WOULD BE FILLED WITH DEEP LOVE❤️</p>
+        </div>
+        <div class="navigation-buttons">
+            <button class="back-btn" onclick="goToPage(1)">← Back</button>
+            <button class="next-btn disabled" id="next-page-2" onclick="goToPage(3)">Next →</button>
+        </div>
+    </div>
+
+    <div id="page3" class="card-page">
+        <div class="letter-box">
+            <p class="for-you">HAPPY </p>
+            <h2 class="letter-title">ANNIVERSARY ✨</h2>
+            <h3 class="dear">TO MY DEAREST PARENTS</h3>
+            <p class="letter-body">
+                Your relationship is one of the greatest blessings of my life. Thank you for showing me what true partnership looks like.❤️
+            </p>
+            <p class="signature">
+                With all my love — SAKSHAM 💌
+            </p>
+            <img src="https://th.bing.com/th/id/R.a1e454ea161213ef6109dee26a95401f?rik=q%2bGP7gwbzCRh7w&riu=http%3a%2f%2fwww.lovethispic.com%2fuploaded_images%2f223022-Beautiful-Happy-Anniversary-Quote-Image.jpg&ehk=GwXEC2%2fS%2bF79i5SUjeDLiUG80J7vDGS%2bZjioiD8FWPM%3d&risl=&pid=ImgRaw&r=0" alt="Cute cat with a bouquet" class="letter-kitty">
+        </div>
+        <div class="navigation-buttons">
+            <button class="back-btn" onclick="goToPage(2)">← Back</button>
+            <button class="next-btn" onclick="goToPage(4)">Next →</button>
+        </div>
+    </div>
+
+    <div id="page4" class="card-page">
+        <div class="card-content">
+            <p class="for-my">FOR MY PARENTS ✨</p>
+            <h2 class="apology">Thank You</h2>
+            <h1 class="name-header">FOR BEING MINE ❤️</h1>
+            <p class="message-body">
+                I hope this little space made you smile. <br> You are my favorite part of every day — always.
+            </p>
+             <img src="https://tse3.mm.bing.net/th/id/OIP.TlyQmroQxkjYvxEO6JUzGgHaHa?cb=ucfimgc2&rs=1&pid=ImgDetMain&o=7&rm=3" alt="A kitten offering a rose" class="kitty-icon final-image">
+            
+            <p class="signature-thankyou">
+                VISHAL KHARE ❤️ KRISHNA KHARE 🥂
+            </p>
+        </div>
+        <div class="navigation-buttons">
+            <button class="back-btn" onclick="goToPage(3)">← Back</button>
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
